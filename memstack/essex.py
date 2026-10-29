@@ -20,6 +20,8 @@ from pathlib import Path
 from typing import Iterable, TextIO
 
 
+import utils.transport
+import utils.session
 DATASET_ID = "openneuro.ds006142.v1.0.2"
 FIRST_WATCH_LABELS = {
     "startOfNotRecognisedClip": "not_recognised",
